@@ -67,11 +67,7 @@ An embedded systems project combining Python, computer vision and a Flutter mobi
 
 <br/>
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=idriss-idriss&layout=compact&hide=html,css,c%2B%2B,cmake,swift,c,objective-c,kotlin,shell,javascript,typescript&bg_color=000000&title_color=7ee02a&text_color=ffffff&border_color=ffffff&title=Most%20Used%20Languages" alt="Most used languages" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="180" src="https://github-readme-stats.vercel.app/api/?username=idriss-idriss&show_icons=true&bg_color=000000&title_color=7ee02a&icon_color=4a9eff&text_color=ffffff&border_color=ffffff&count_private=true&include_all_commits=true&custom_title=Idriss's%20GitHub%20Stats" alt="GitHub stats" />
-</p>
+
 
 <p align="center">
   <i>Building. Connecting. Exploring. Innovating.</i>
